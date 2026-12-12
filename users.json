@@ -1,0 +1,23 @@
+{
+  "84VJ5l6KZTbgLHqTasixINXM73K3": {
+    "createdAt": 1796939137903,
+    "firstName": "selim",
+    "lastName": "isik",
+    "password": "abc123",
+    "active": true,
+    "userid": "84VJ5l6KZTbgLHqTasixINXM73K3",
+    "email": "admin@gmail.com",
+    "role": "admin"
+  },
+  "hhI7qf6L7EMLMz1zxoNvfZmpTin1": {
+    "createdAt": 1796914886459,
+    "firstName": "Ahmet",
+    "lastName": "Erdem",
+    "password": "",
+    "role": "User",
+    "userid": "hhI7qf6L7EMLMz1zxoNvfZmpTin1",
+    "email": "ahmet@gmail.com",
+    "isActive": false,
+    "active": true
+  }
+}
